@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../components/block.dart';
+import '../components/mood_selector.dart';
 import '../components/button.dart';
 import '../components/text_area.dart';
 
@@ -55,6 +56,11 @@ class Home extends StatelessWidget {
                 )
               ),
               const SizedBox(height: 8),
+
+              //Mood selector
+              const MoodSelector(),
+              const SizedBox(height: 10,),
+              
               Container(
                 padding:
                     const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
